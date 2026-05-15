@@ -1,0 +1,376 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Length 2515 >>
+stream
+0.965 0.968 0.985 rg
+0 0 595 842 re f
+0.080 0.070 0.200 rg
+0 632 595 210 re f
+0.140 0.110 0.340 rg
+36 664 523 126 re f
+1.000 1.000 1.000 rg
+BT /F2 25 Tf 54 754 Td (AURELIA COMMAND CENTER) Tj ET
+0.830 0.800 1.000 rg
+BT /F1 13 Tf 56 726 Td (Final Version 5 - Premium Company Operations Dashboard) Tj ET
+0.890 0.910 1.000 rg
+BT /F1 10.5 Tf 56 698 Td (Owner: Parinidhi Jain   |   Company: Aurelia Works Pvt. Ltd.) Tj ET
+0.120 0.100 0.340 rg
+BT /F2 18 Tf 48 592 Td (What to show in 4 minutes) Tj ET
+0.770 0.720 0.950 RG
+48 582 m 547 582 l S
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 560 Td (? Secure company login with no credentials exposed on the public screen.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 543 Td (? Leadership dashboard with projects, people, overdue work, logged hours, and) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 528 Td (  portfolio health.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 511 Td (? Company hierarchy, team directory, employee workload, and block/unblock access) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 496 Td (  control.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 479 Td (? Real project portfolio with Kanban delivery board, members, timeline, and risk) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 464 Td (  indicators.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 447 Td (? Professional Issue Room chat for blockers, risks, decisions, pinned notes, and) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 432 Td (  updates.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 415 Td (? Timeline/audit view for project and company activity.) Tj ET
+0.180 0.130 0.480 rg
+BT /F2 13 Tf 48 386 Td (Local run) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 368 Td (cd pari_project/version_5) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 352 Td (./run.sh) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 336 Td (Open: http://localhost:8005) Tj ET
+0.180 0.130 0.480 rg
+BT /F2 13 Tf 48 310 Td (Recommended demo login) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 292 Td (Email: parinidhi@aureliaworks.in) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 276 Td (Password: password123) Tj ET
+0.380 0.400 0.480 rg
+BT /F1 9.5 Tf 56 260 Td (All credentials are in LOGIN_CREDENTIALS.txt. The login screen) Tj ET
+0.380 0.400 0.480 rg
+BT /F1 9.5 Tf 56 245 Td (  intentionally does not display passwords.) Tj ET
+0.880 0.880 0.920 RG
+48 32 m 547 32 l S
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 48 18 Td (Aurelia Command Center v5 - 4-Minute Demo Guide) Tj ET
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 507 18 Td (Page 1) Tj ET
+endstream
+endobj
+2 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 1 0 R >>
+endobj
+3 0 obj
+<< /Length 2716 >>
+stream
+1.000 1.000 1.000 rg
+0 0 595 842 re f
+0.120 0.100 0.340 rg
+BT /F2 18 Tf 48 794 Td (Demo flow: 0:00 to 2:35) Tj ET
+0.770 0.720 0.950 RG
+48 784 m 547 784 l S
+0.900 0.880 1.000 rg
+48 757 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 764 Td (0:00-0:25) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 763 Td (Login and positioning) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 734 Td (? Open the app and sign in as Parinidhi Jain.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 719 Td (? Say: This is a secure operations workspace for a real company setup.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 704 Td (  Public signup is disabled; only company-created accounts can log in.) Tj ET
+0.900 0.880 1.000 rg
+48 672 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 679 Td (0:25-1:05) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 678 Td (Command Dashboard) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 649 Td (? Show project, member, task, overdue, and logged-hours cards.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 634 Td (? Point to portfolio health/status graphics and latest activity.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 619 Td (? Say: Leadership gets delivery risk, workload, and progress in one place.) Tj ET
+0.900 0.880 1.000 rg
+48 587 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 594 Td (1:05-1:45) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 593 Td (Hierarchy and team control) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 564 Td (? Open Company Hierarchy to show CEO -> Admin/Managers -> Project Leads ->) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 549 Td (  Team Members.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 534 Td (? Open Team Directory and one employee workload drawer.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 519 Td (? Show assigned work, estimated hours, logged hours, and project) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 504 Td (  allocation.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 489 Td (? Mention block/unblock access for company security.) Tj ET
+0.900 0.880 1.000 rg
+48 457 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 464 Td (1:45-2:35) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 463 Td (Project portfolio and workspace) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 434 Td (? Open Project Portfolio and select an active project.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 419 Td (? Show project status, budget/timeline, members, and project pulse.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 404 Td (? Show Kanban board and move a task if needed.) Tj ET
+0.880 0.880 0.920 RG
+48 32 m 547 32 l S
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 48 18 Td (Aurelia Command Center v5 - 4-Minute Demo Guide) Tj ET
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 507 18 Td (Page 2) Tj ET
+endstream
+endobj
+4 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 3 0 R >>
+endobj
+5 0 obj
+<< /Length 2999 >>
+stream
+1.000 1.000 1.000 rg
+0 0 595 842 re f
+0.120 0.100 0.340 rg
+BT /F2 18 Tf 48 794 Td (Demo flow: 2:35 to 4:00) Tj ET
+0.770 0.720 0.950 RG
+48 784 m 547 784 l S
+0.900 0.880 1.000 rg
+48 757 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 764 Td (2:35-3:20) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 763 Td (Professional Issue Room chat) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 734 Td (? In the project page, show the Issue Room panel.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 719 Td (? Click + Message and create a BLOCKER, RISK, DECISION, or UPDATE.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 704 Td (? Recommended message: BLOCKER: Vendor API credentials pending. Owner) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 689 Td (  review needed today.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 674 Td (? Say: Communication is connected to the project, not lost in random) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 659 Td (  chats.) Tj ET
+0.900 0.880 1.000 rg
+48 627 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 634 Td (3:20-3:50) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 633 Td (Timeline and audit activity) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 604 Td (? Open Timeline.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 589 Td (? Show project milestones and activity feed.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 574 Td (? Say: Management can see progress, decisions, and access actions over) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 559 Td (  time.) Tj ET
+0.900 0.880 1.000 rg
+48 527 86 24 re f
+0.200 0.150 0.500 rg
+BT /F2 10 Tf 56 534 Td (3:50-4:00) Tj ET
+0.080 0.090 0.180 rg
+BT /F2 13 Tf 152 533 Td (Close strong) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 504 Td (? Say: This final version is ready for company demo and assessment) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 489 Td (  submission: secure access, role control, projects, hierarchy, workload,) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.2 Tf 66 474 Td (  issue communication, and Railway-ready deployment.) Tj ET
+0.180 0.130 0.480 rg
+BT /F2 13 Tf 48 447 Td (One-line opener) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 429 Td (Aurelia Command Center is a premium company operations system for Parinidhi) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 414 Td (  Jain's team, built with Python FastAPI, SQLite, and a polished JavaScript) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 399 Td (  frontend.) Tj ET
+0.180 0.130 0.480 rg
+BT /F2 13 Tf 48 384 Td (One-line closer) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 366 Td (It covers the full assessment requirements and adds company-grade features:) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 351 Td (  access control, hierarchy, workloads, timelines, and professional project) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 56 336 Td (  issue rooms.) Tj ET
+0.880 0.880 0.920 RG
+48 32 m 547 32 l S
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 48 18 Td (Aurelia Command Center v5 - 4-Minute Demo Guide) Tj ET
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 507 18 Td (Page 3) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3864 >>
+stream
+0.965 0.968 0.985 rg
+0 0 595 842 re f
+0.120 0.100 0.340 rg
+BT /F2 18 Tf 48 794 Td (Capability checklist for the video) Tj ET
+0.770 0.720 0.950 RG
+48 784 m 547 784 l S
+0.230 0.680 0.450 rg
+48 759 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 761 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 762 Td (Authentication: login with real company account.) Tj ET
+0.230 0.680 0.450 rg
+48 742 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 744 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 745 Td (Role-based access: Owner/Admin/Manager/Member structure.) Tj ET
+0.230 0.680 0.450 rg
+48 725 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 727 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 728 Td (Dashboard: status cards, graphics, workload, activity.) Tj ET
+0.230 0.680 0.450 rg
+48 708 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 710 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 711 Td (Projects: 10 realistic projects with owners, budgets, timelines.) Tj ET
+0.230 0.680 0.450 rg
+48 691 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 693 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 694 Td (Tasks: Kanban board, assignment, priority, status, overdue tracking.) Tj ET
+0.230 0.680 0.450 rg
+48 674 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 676 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 677 Td (Team: 20 Indian company members with hierarchy and departments.) Tj ET
+0.230 0.680 0.450 rg
+48 657 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 659 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 660 Td (Work hours: estimated hours, logged hours, recent time entries.) Tj ET
+0.230 0.680 0.450 rg
+48 640 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 642 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 643 Td (Access control: block/unblock user accounts.) Tj ET
+0.230 0.680 0.450 rg
+48 623 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 625 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 626 Td (Issue Room: professional project chat for blockers, risks, decisions,) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 611 Td (  updates.) Tj ET
+0.230 0.680 0.450 rg
+48 591 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 593 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 594 Td (Timeline: project milestones and audit activity.) Tj ET
+0.230 0.680 0.450 rg
+48 574 12 12 re f
+1.000 1.000 1.000 rg
+BT /F2 6 Tf 50 576 Td (OK) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10.5 Tf 70 577 Td (Deployment: Railway-ready Python FastAPI app.) Tj ET
+0.180 0.130 0.480 rg
+BT /F2 13 Tf 48 548 Td (Recording tips) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 530 Td (? Keep browser zoom around 90-100% so the premium UI and side panels fit) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 515 Td (  clearly.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 500 Td (? Do not show LOGIN_CREDENTIALS.txt in the video unless asked; just type the) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 485 Td (  owner login.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 470 Td (? Use a clear voice and follow the minute marks. Do not spend too long on one) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 455 Td (  screen.) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 440 Td (? End by showing README.txt and mentioning the live URL/GitHub repo will be) Tj ET
+0.160 0.180 0.260 rg
+BT /F1 10 Tf 56 425 Td (  submitted.) Tj ET
+0.180 0.130 0.480 rg
+BT /F2 13 Tf 48 402 Td (Submission reminder) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 384 Td (Live URL) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 368 Td (GitHub repository link) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 352 Td (README.txt) Tj ET
+0.080 0.100 0.160 rg
+BT /F3 10.5 Tf 56 336 Td (4-minute demo video) Tj ET
+0.880 0.880 0.920 RG
+48 32 m 547 32 l S
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 48 18 Td (Aurelia Command Center v5 - 4-Minute Demo Guide) Tj ET
+0.420 0.440 0.520 rg
+BT /F1 8 Tf 507 18 Td (Page 4) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 16 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 9 0 R /F2 10 0 R /F3 11 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+10 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+12 0 obj
+<< /Type /Pages /Kids [2 0 R 4 0 R 6 0 R 8 0 R] /Count 4 >>
+endobj
+13 0 obj
+<< /Type /Catalog /Pages 16 0 R >>
+endobj
+xref
+0 14
+0000000000 65535 f 
+0000000015 00000 n 
+0000002582 00000 n 
+0000002731 00000 n 
+0000005499 00000 n 
+0000005648 00000 n 
+0000008699 00000 n 
+0000008848 00000 n 
+0000012764 00000 n 
+0000012913 00000 n 
+0000012983 00000 n 
+0000013059 00000 n 
+0000013128 00000 n 
+0000013204 00000 n 
+trailer
+<< /Size 14 /Root 13 0 R >>
+startxref
+13255
+%%EOF

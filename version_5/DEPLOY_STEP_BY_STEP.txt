@@ -1,0 +1,76 @@
+AURELIA COMMAND CENTER V5 — EASY PRIVATE GITHUB + RAILWAY DEPLOYMENT
+
+IMPORTANT SECURITY RULES
+1. Keep GitHub repo PRIVATE.
+2. Do not push .env, .venv, database files, or logs.
+3. LOGIN_CREDENTIALS.txt is for demo/private evaluator access only.
+4. After assessment, change passwords or remove demo credentials.
+5. Invite only required evaluator/company GitHub accounts.
+
+STEP 1 — OPEN TERMINAL IN FINAL FOLDER
+cd /Users/nitish/Documents/Codex/2026-05-14/create-new-project-or-content/pari_project/version_5
+
+STEP 2 — CHECK FILES THAT WILL BE IGNORED
+The .gitignore file is already created. It ignores:
+- .venv
+- *.db
+- .env
+- logs
+- __pycache__
+
+STEP 3 — CREATE PRIVATE GITHUB REPO
+Go to GitHub -> New repository
+Repository name: aurelia-command-center
+Visibility: Private
+Do not add README, .gitignore, or license on GitHub.
+Click Create repository.
+
+STEP 4 — PUSH PROJECT TO GITHUB
+Run these commands:
+
+git init
+git add .
+git status
+
+Check git status carefully. Make sure these are NOT listed:
+- .venv
+- aurelia_command_center_v5.db
+- any .env file
+
+Then run:
+
+git commit -m "Final v5 Aurelia Command Center"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/aurelia-command-center.git
+git push -u origin main
+
+Replace YOUR_USERNAME with your GitHub username.
+
+STEP 5 — GIVE PRIVATE ACCESS
+GitHub repo -> Settings -> Collaborators -> Add people
+Add evaluator/company GitHub username or email.
+
+STEP 6 — DEPLOY ON RAILWAY
+Go to Railway -> New Project -> Deploy from GitHub repo
+Select: aurelia-command-center
+If Railway asks for GitHub access, allow access only to this one repo.
+
+STEP 7 — RAILWAY SETTINGS
+Root Directory: leave blank if repo contains version_5 files directly.
+Start Command: python backend/main.py
+Health Check Path: /api/health
+
+STEP 8 — GENERATE LIVE URL
+In Railway service -> Settings/Networking -> Generate Public Domain
+Open the URL.
+Login using credentials from LOGIN_CREDENTIALS.txt.
+
+STEP 9 — SUBMIT
+Submit:
+- Railway Live URL
+- Private GitHub repo link
+- README.txt
+- Demo video
+
+RECOMMENDED DEMO LOGIN
+parinidhi@aureliaworks.in / password123

@@ -1,0 +1,28 @@
+AURELIA COMMAND CENTER — VERSION 6 BUILD VERIFICATION
+
+Final version: version_6
+Verification date: 2026-05-15
+
+Checked:
+- Python backend syntax: OK
+- JavaScript frontend syntax: OK
+- Health endpoint: OK
+- Owner login: OK
+- Public signup disabled: OK
+- Dashboard API: OK
+- 20 seeded members: OK
+- 10 seeded projects: OK
+- 30 seeded tasks: OK
+- Optimistic Kanban drag/drop code: OK
+- Esc overlay dismissal: OK
+- Cmd/Ctrl+K search shortcut: OK
+- Click-outside overlay dismissal: OK
+- Login admin-reset hint: OK
+- Drag fade CSS: OK
+
+Run command:
+cd pari_project/version_6
+./run.sh
+
+Local URL:
+http://localhost:8006

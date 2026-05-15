@@ -1,0 +1,130 @@
+AURELIA COMMAND CENTER v4 — LOGIN DETAILS
+
+Important:
+- These credentials are NOT shown inside the app login screen.
+- Only these seeded users, plus users created from the app, can log in.
+- Password for every seeded account: password123
+- Recommended demo owner login: parinidhi@aureliaworks.in / password123
+
+COMPANY: Aurelia Works Pvt. Ltd.
+OWNER / CEO: Parinidhi Jain
+
+1. Parinidhi Jain
+   Role: CEO & Founder
+   Access: OWNER
+   Email: parinidhi@aureliaworks.in
+   Password: password123
+
+2. Arjun Khanna
+   Role: COO
+   Access: ADMIN
+   Email: arjun@aureliaworks.in
+   Password: password123
+
+3. Sneha Reddy
+   Role: CTO
+   Access: ADMIN
+   Email: sneha@aureliaworks.in
+   Password: password123
+
+4. Aarav Mehta
+   Role: Head of Delivery
+   Access: MANAGER
+   Email: aarav@aureliaworks.in
+   Password: password123
+
+5. Nisha Verma
+   Role: HR & Admin Manager
+   Access: ADMIN
+   Email: nisha@aureliaworks.in
+   Password: password123
+
+6. Vikram Rao
+   Role: Operations Manager
+   Access: MANAGER
+   Email: vikram@aureliaworks.in
+   Password: password123
+
+7. Priya Nambiar
+   Role: Finance Manager
+   Access: MANAGER
+   Email: priya@aureliaworks.in
+   Password: password123
+
+8. Ananya Sharma
+   Role: Design Lead
+   Access: MANAGER
+   Email: ananya@aureliaworks.in
+   Password: password123
+
+9. Rohan Iyer
+   Role: Project Lead - Web Apps
+   Access: MANAGER
+   Email: rohan@aureliaworks.in
+   Password: password123
+
+10. Kavya Menon
+    Role: Project Lead - Mobile
+    Access: MANAGER
+    Email: kavya@aureliaworks.in
+    Password: password123
+
+11. Rahul Sinha
+    Role: Project Lead - Data
+    Access: MANAGER
+    Email: rahul@aureliaworks.in
+    Password: password123
+
+12. Dev Patel
+    Role: Backend Engineer
+    Access: MEMBER
+    Email: dev@aureliaworks.in
+    Password: password123
+
+13. Neha Gupta
+    Role: Frontend Engineer
+    Access: MEMBER
+    Email: neha@aureliaworks.in
+    Password: password123
+
+14. Aditya Kulkarni
+    Role: Mobile Engineer
+    Access: MEMBER
+    Email: aditya@aureliaworks.in
+    Password: password123
+
+15. Meera Nair
+    Role: QA Lead
+    Access: MEMBER
+    Email: meera@aureliaworks.in
+    Password: password123
+
+16. Kabir Malhotra
+    Role: Data Analyst
+    Access: MEMBER
+    Email: kabir@aureliaworks.in
+    Password: password123
+
+17. Isha Kapoor
+    Role: Marketing Lead
+    Access: MEMBER
+    Email: isha@aureliaworks.in
+    Password: password123
+
+18. Sanjay Bansal
+    Role: Sales Lead
+    Access: MEMBER
+    Email: sanjay@aureliaworks.in
+    Password: password123
+
+19. Tanya Bose
+    Role: Customer Success Manager
+    Access: MEMBER
+    Email: tanya@aureliaworks.in
+    Password: password123
+
+20. Imran Sheikh
+    Role: DevOps Engineer
+    Access: MEMBER
+    Email: imran@aureliaworks.in
+    Password: password123
