@@ -1,0 +1,39 @@
+PHENOX COMMAND CENTER EXECUTIVE BUILD — FINAL FILES
+
+Everything needed is inside this version_9 folder.
+Executive-ready package with clean login screen, AI-company UI, charts, and intern mentor pods.
+
+Executive build adds a calmer premium UI plus graph/chart dashboards.
+
+MAIN SUBMISSION FILES
+- README.txt
+- LOGIN_CREDENTIALS.txt
+- DEMO_4_MIN_GUIDE.pdf
+- SUBMISSION_CHECKLIST.txt
+
+HELPER FILES
+- DEPLOY_STEP_BY_STEP.txt
+- FINAL_FILES_LIST.txt
+- BUILD_VERIFICATION.txt
+
+SOURCE CODE
+- backend/main.py
+- backend/requirements.txt
+- frontend/index.html
+- frontend/assets/app.js
+- frontend/assets/styles.css
+
+RUN/DEPLOY FILES
+- run.sh
+- requirements.txt
+- Dockerfile
+- railway.json
+- runtime.txt
+- .gitignore
+- backend/.env.example
+
+LOCAL APP URL
+http://localhost:8009
+
+RECOMMENDED LOGIN
+parinidhi@phenoxworks.in / password123

@@ -1,0 +1,24 @@
+PHENOX COMMAND CENTER VERSION 7 — SUBMISSION CHECKLIST
+
+Use only this folder:
+pari_project/version_7
+
+SUBMIT THESE
+1. Live Railway URL
+2. Private GitHub repository link
+3. README.txt
+4. 2-5 minute demo video
+
+IMPORTANT FILES IN THIS FOLDER
+- README.txt
+- LOGIN_CREDENTIALS.txt
+- DEMO_4_MIN_GUIDE.pdf
+- DEPLOY_STEP_BY_STEP.txt
+- FINAL_FILES_LIST.txt
+- BUILD_VERIFICATION.txt
+
+RECOMMENDED DEMO LOGIN
+parinidhi@phenoxworks.in / password123
+
+LOCAL URL
+http://localhost:8007

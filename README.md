@@ -1,41 +1,41 @@
-# Aurelia Command Center — Final Submission
+# Phenox Command Center — Final Submission
 
-Use **`version_6`** as the final project.
+Use **`version_8`** as the final project.
 
-Aurelia Command Center is a premium full-stack company operations dashboard for **Aurelia Works Pvt. Ltd.**, owned by **Parinidhi Jain**.
+Phenox Command Center is a premium full-stack company operations dashboard for **Phenox Works Pvt. Ltd.**, owned by **Parinidhi Jain**.
 
 ## Final folder
 
 ```text
-pari_project/version_6
+pari_project/version_8
 ```
 
 ## Run locally
 
 ```bash
-cd pari_project/version_6
+cd pari_project/version_8
 ./run.sh
 ```
 
 Open:
 
 ```text
-http://localhost:8006
+http://localhost:8008
 ```
 
 ## Important files
 
 ```text
-version_6/README.txt              Final README for upload
-version_6/LOGIN_CREDENTIALS.txt   Login accounts for testing/demo
-version_6/DEMO_4_MIN_GUIDE.pdf    4-minute demo guide
-version_6/DEMO_4_MIN_SCRIPT.md    Demo script in Markdown
+version_8/README.txt              Final README for upload
+version_8/LOGIN_CREDENTIALS.txt   Login accounts for testing/demo
+version_8/DEMO_4_MIN_GUIDE.pdf    4-minute demo guide
+version_8/DEMO_4_MIN_SCRIPT.md    Demo script in Markdown
 ```
 
 ## Recommended demo login
 
 ```text
-parinidhi@aureliaworks.in / password123
+parinidhi@phenoxworks.in / password123
 ```
 
 ## Main capabilities

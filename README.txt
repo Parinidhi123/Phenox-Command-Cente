@@ -1,26 +1,26 @@
-AURELIA COMMAND CENTER — FINAL SUBMISSION
+PHENOX COMMAND CENTER — FINAL SUBMISSION
 
 Final project folder:
-pari_project/version_6
+pari_project/version_8
 
 Owner: Parinidhi Jain
-Company: Aurelia Works Pvt. Ltd.
+Company: Phenox Works Pvt. Ltd.
 
 HOW TO RUN
-cd pari_project/version_6
+cd pari_project/version_8
 ./run.sh
-Open: http://localhost:8006
+Open: http://localhost:8008
 
 LOGIN
 Credentials are in:
-version_6/LOGIN_CREDENTIALS.txt
+version_8/LOGIN_CREDENTIALS.txt
 
 Recommended owner login:
-parinidhi@aureliaworks.in / password123
+parinidhi@phenoxworks.in / password123
 
 DEMO GUIDE
 The 4-minute demo guide is:
-version_6/DEMO_4_MIN_GUIDE.pdf
+version_8/DEMO_4_MIN_GUIDE.pdf
 
 FEATURES
 - Secure company login
@@ -37,3 +37,5 @@ FEATURES
 - Timeline and audit activity
 - Premium dashboard UI
 - Railway-ready Python FastAPI deployment
+
+Version 8 includes premium graph/chart dashboards and a calmer professional UI.

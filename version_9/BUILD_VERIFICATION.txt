@@ -1,0 +1,44 @@
+PHENOX COMMAND CENTER — BUILD VERIFICATION
+
+Final folder: version_9
+Verification date: 2026-05-15
+
+Checked:
+- Product name changed to Phenox Command Center: OK
+- Company name changed to Phenox AI Labs Pvt. Ltd.: OK
+- Email domain changed to phenoxworks.in: OK
+- Python backend syntax: OK
+- JavaScript frontend syntax: OK
+- Health endpoint: OK
+- Owner login: OK
+- Public signup disabled: OK
+- Dashboard API: OK
+- 45 preloaded members: OK
+- 25 preloaded interns: OK
+- 11 preloaded projects: OK
+- 35 preloaded tasks: OK
+- Optimistic Kanban drag/drop code: OK
+- Esc overlay dismissal: OK
+- Cmd/Ctrl+K search shortcut: OK
+- Click-outside overlay dismissal: OK
+- Login admin-reset hint: OK
+- Drag fade CSS: OK
+- Executive Insights page: OK
+- Donut/bar/line/radar graph charts: OK
+- Portfolio matrix chart: OK
+- Department heatmap chart: OK
+- Calm gradient UI theme: OK
+- README is TXT only: OK
+- Demo guide is PDF only: OK
+- Login credentials are TXT: OK
+- Intern Cohort page: OK
+- Project-lead intern mentor pods: OK
+- Login page cleaned of member/project/intern counts: OK
+- No visible app version label in UI: OK
+
+Run command:
+cd pari_project/version_9
+./run.sh
+
+Local URL:
+http://localhost:8009

@@ -1,0 +1,41 @@
+PHENOX COMMAND CENTER — VERSION 8 BUILD VERIFICATION
+
+Final version: version_8
+Verification date: 2026-05-15
+
+Checked:
+- Product name changed to Phenox Command Center: OK
+- Company name changed to Phenox Works Pvt. Ltd.: OK
+- Email domain changed to phenoxworks.in: OK
+- Python backend syntax: OK
+- JavaScript frontend syntax: OK
+- Health endpoint: OK
+- Owner login: OK
+- Public signup disabled: OK
+- Dashboard API: OK
+- 45 seeded members: OK
+- 25 seeded interns: OK
+- 11 seeded projects: OK
+- 35 seeded tasks: OK
+- Optimistic Kanban drag/drop code: OK
+- Esc overlay dismissal: OK
+- Cmd/Ctrl+K search shortcut: OK
+- Click-outside overlay dismissal: OK
+- Login admin-reset hint: OK
+- Drag fade CSS: OK
+- Executive Insights page: OK
+- Donut/bar/line/radar graph charts: OK
+- Portfolio matrix chart: OK
+- Department heatmap chart: OK
+- Calm gradient UI theme: OK
+- README is TXT only: OK
+- Demo guide is PDF only: OK
+- Login credentials are TXT: OK
+
+Run command:
+cd pari_project/version_8
+./run.sh
+
+Local URL:
+http://localhost:8008
+- Intern Cohort page: OK
