@@ -57,9 +57,13 @@ function renderAuth(signup = false) {
       <div class="auth-art">
         <div class="brand"><span class="logo"></span><span>Phenox Command Center</span></div>
         <div>
-          <h1 style="font-size:54px;max-width:760px">Private AI operations command center for Phenox leadership.</h1>
-          <p style="color:rgba(255,255,255,.78);max-width:680px">A secure executive workspace for AI delivery, model operations, project health, team capacity, issue rooms, and leadership decisions.</p>
-          <div class="login-ai-graphic"><span></span><span></span><span></span><div><b>AI</b><small>Command intelligence</small></div></div>
+          <h1 style="font-size:54px;max-width:760px">A calmer, sharper AI command center for Phenox leadership.</h1>
+          <p style="color:rgba(255,255,255,.78);max-width:680px">A premium visual workspace for AI delivery, projects, people, risks, timelines, work hours, issue rooms, and executive decisions.</p>
+          <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:26px">
+            <div class="card pad" style="background:rgba(255,255,255,.12);color:white"><b>45 Members</b><p style="color:rgba(255,255,255,.7)">CEO → managers → PLs → specialists → interns</p></div>
+            <div class="card pad" style="background:rgba(255,255,255,.12);color:white"><b>11 Projects</b><p style="color:rgba(255,255,255,.7)">Real AI-company delivery + intern hub</p></div>
+            <div class="card pad" style="background:rgba(255,255,255,.12);color:white"><b>25 Interns</b><p style="color:rgba(255,255,255,.7)">Dedicated internship cohort workspace</p></div>
+          </div>
         </div>
         <div class="auth-micro-grid"><span>Private access</span><span>AI delivery ops</span><span>Executive ready</span></div>
       </div>
